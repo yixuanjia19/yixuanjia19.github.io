@@ -1,35 +1,73 @@
 <!DOCTYPE html>
-<html lang="zh-CN">
+<html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Yixuan Jia | Academic Homepage</title>
+    <title>Yixuan Jia | Quantitative Finance</title>
     <style>
+        * {
+            box-sizing: border-box;
+        }
         body {
             font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
             line-height: 1.6;
-            color: #333;
-            max-width: 800px;
-            margin: 40px auto;
-            padding: 0 20px;
-            background-color: #fafafa;
+            color: #2c3e50;
+            max-width: 860px;
+            margin: 0 auto;
+            padding: 0 20px 60px 20px;
+            background-color: #f8f9fa;
         }
+
+        /* 顶部导航栏样式 */
+        header {
+            position: sticky;
+            top: 0;
+            background-color: rgba(248, 249, 250, 0.95);
+            backdrop-filter: blur(5px);
+            padding: 15px 0;
+            border-bottom: 1px solid #e9ecef;
+            margin-bottom: 30px;
+            z-index: 1000;
+        }
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .nav-logo {
+            font-weight: bold;
+            font-size: 1.2rem;
+            color: #00274C;
+            text-decoration: none;
+        }
+        .nav-links a {
+            margin-left: 20px;
+            color: #495057;
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.2s;
+        }
+        .nav-links a:hover {
+            color: #00274C;
+        }
+
+        /* 标题与个人简介 */
         h1 {
-            color: #111;
-            font-size: 2.2rem;
+            color: #00274C;
+            font-size: 2.3rem;
             margin-bottom: 5px;
         }
         .subtitle {
-            color: #666;
-            font-size: 1.1rem;
+            color: #6c757d;
+            font-size: 1.15rem;
             margin-top: 0;
             margin-bottom: 25px;
         }
         h2 {
             border-bottom: 2px solid #00274C;
-            padding-bottom: 5px;
+            padding-bottom: 6px;
             color: #00274C;
-            margin-top: 30px;
+            margin-top: 40px;
         }
         a {
             color: #00274C;
@@ -38,13 +76,64 @@
         a:hover {
             text-decoration: underline;
         }
+
+        /* 联系方式框 */
         .contact-info {
-            background: #fff;
-            padding: 15px 20px;
+            background: #ffffff;
+            padding: 18px 22px;
             border-radius: 8px;
-            box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+            box-shadow: 0 2px 5px rgba(0,0,0,0.05);
             margin-bottom: 30px;
+            border-left: 4px solid #00274C;
         }
+        .contact-info p {
+            margin: 5px 0;
+        }
+
+        /* 项目卡片列表 */
+        .project-card {
+            background: #ffffff;
+            border-radius: 8px;
+            padding: 20px;
+            margin-bottom: 20px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+            border: 1px solid #e9ecef;
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+        .project-card:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+        }
+        .project-title {
+            font-size: 1.2rem;
+            font-weight: bold;
+            color: #00274C;
+            margin-top: 0;
+            margin-bottom: 8px;
+        }
+        .project-tags {
+            margin-bottom: 12px;
+        }
+        .tag {
+            display: inline-block;
+            background: #e9ecef;
+            color: #495057;
+            font-size: 0.8rem;
+            padding: 3px 8px;
+            border-radius: 4px;
+            margin-right: 6px;
+            font-family: monospace;
+        }
+        .project-links {
+            margin-top: 15px;
+        }
+        .project-links a {
+            display: inline-block;
+            margin-right: 15px;
+            font-size: 0.9rem;
+            font-weight: 500;
+        }
+
         ul {
             padding-left: 20px;
         }
@@ -55,31 +144,98 @@
 </head>
 <body>
 
-    <h1>Yixuan Jia</h1>
-    <p class="subtitle">Graduate Student in Quantitative Finance and Risk Management</p>
+    <!-- 顶部导航栏 -->
+    <header>
+        <nav>
+            <a href="#" class="nav-logo">Yixuan Jia</a>
+            <div class="nav-links">
+                <a href="#about">About</a>
+                <a href="#projects">Projects</a>
+                <a href="#education">Education</a>
+                <a href="#contact">Contact</a>
+            </div>
+        </nav>
+    </header>
 
-    <div class="contact-info">
-        <p><strong>Email:</strong> yixuanjia19@gmail.com</p>
-        <p><strong>Location:</strong> Ann Arbor, MI</p>
-    </div>
+    <!-- 主体区域 -->
+    <section id="about">
+        <h1>Yixuan Jia</h1>
+        <p class="subtitle">Graduate Student in Quantitative Finance and Risk Management</p>
 
-    <h2>About Me</h2>
-    <p>
-        Welcome to my personal homepage! I am currently pursuing a Master's degree in Quantitative Finance and Risk Management at the University of Michigan, Ann Arbor. Previously, I completed my Bachelor's degree in Economics with a minor in Political Science at Peking University.
-    </p>
+        <p>
+            Welcome to my personal website! I am currently pursuing a Master's degree in Quantitative Finance and Risk Management at the University of Michigan, Ann Arbor. Previously, I completed my Bachelor's degree in Economics with a minor in Political Science at Peking University.
+        </p>
 
-    <h2>Research & Career Interests</h2>
-    <ul>
-        <li>Quantitative Finance & Algorithmic Trading</li>
-        <li>Financial Engineering & Mathematical Modeling</li>
-        <li>Time Series Analysis & Stochastic Calculus</li>
-    </ul>
+        <h3>Research & Career Interests</h3>
+        <ul>
+            <li>Quantitative Research & Algorithmic Trading</li>
+            <li>Financial Engineering & Mathematical Modeling</li>
+            <li>Stochastic Calculus & Time Series Econometrics</li>
+            <li>C++ and Python High-Performance Computing</li>
+        </ul>
+    </section>
 
-    <h2>Education</h2>
-    <ul>
-        <li><strong>University of Michigan, Ann Arbor</strong> — M.S. in Quantitative Finance & Risk Management (2026 – Present)</li>
-        <li><strong>Peking University</strong> — B.A. in Economics, Minor in Political Science (2022 – 2026)</li>
-    </ul>
+    <!-- 项目展现区（简历核心展示区） -->
+    <section id="projects">
+        <h2>Quantitative Projects</h2>
+        
+        <!-- 项目卡片 1 -->
+        <div class="project-card">
+            <div class="project-title">Algorithmic Trading & High-Frequency Backtesting Framework</div>
+            <div class="project-tags">
+                <span class="tag">C++</span>
+                <span class="tag">Python</span>
+                <span class="tag">Order Book</span>
+                <span class="tag">Backtesting</span>
+            </div>
+            <p>
+                Developed an event-driven algorithmic backtesting framework in C++ to simulate order book dynamics, market impact, and transaction costs for quantitative strategies.
+            </p>
+            <div class="project-links">
+                <a href="https://github.com/yixuanjia19" target="_blank">View on GitHub &rarr;</a>
+            </div>
+        </div>
+
+        <!-- 项目卡片 2 -->
+        <div class="project-card">
+            <div class="project-title">Stochastic Volatility & Option Pricing Models</div>
+            <div class="project-tags">
+                <span class="tag">Python</span>
+                <span class="tag">Monte Carlo</span>
+                <span class="tag">Heston Model</span>
+                <span class="tag">PDE</span>
+            </div>
+            <p>
+                Implemented Monte Carlo simulation and Finite Difference methods to price exotic options under the Heston stochastic volatility model and calibrated model parameters using market data.
+            </p>
+            <div class="project-links">
+                <a href="https://github.com/yixuanjia19" target="_blank">View on GitHub &rarr;</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 教育背景区 -->
+    <section id="education">
+        <h2>Education</h2>
+        <ul>
+            <li>
+                <strong>University of Michigan, Ann Arbor</strong> — M.S. in Quantitative Finance & Risk Management (2026 – Present)
+            </li>
+            <li>
+                <strong>Peking University</strong> — B.A. in Economics, Minor in Political Science (2022 – 2026)
+            </li>
+        </ul>
+    </section>
+
+    <!-- 联系方式区 -->
+    <section id="contact">
+        <h2>Contact</h2>
+        <div class="contact-info">
+            <p><strong>Email:</strong> <a href="mailto:yixuanja@umich.edu">yixuanja@umich.edu</a></p>
+            <p><strong>GitHub:</strong> <a href="https://github.com/yixuanjia19" target="_blank">github.com/yixuanjia19</a></p>
+            <p><strong>Location:</strong> Ann Arbor, MI</p>
+        </div>
+    </section>
 
 </body>
 </html>
